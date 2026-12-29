@@ -1,9 +1,12 @@
 # CCDEV Studio (`ccdev.uk`)
 
-Async B2B launch films, 3D metaphor cinema, and SaaS product UI choreography.
+Async B2B launch films, 3D metaphor cinema, interactive sales-engineering apps, and deterministic pre-launch security/SEO clearance for US, UK & European SaaS teams.
 
 - Studio & Live 1080p Showreels: https://ccdev.uk/
+- CCDEV Clearance (Pre-Launch Security & SEO Gate): https://audit.ccdev.uk/
+- Open OWASP `_headers` & Strict CSP Generator: https://ccdev-studio.github.io/web-clearance/
 - Open Web Video Bitrate & FFmpeg Tool: https://ccdev-studio.github.io/
+- Python CLI (`web-clearance-lite`): https://github.com/ccdev-studio/web-clearance-lite
 - Python CLI (`b2b-video-web-specs`): https://github.com/ccdev-studio/b2b-video-web-specs
 - CCDEV ROI Studio (B2B ROI Calculators & CFO PDFs): https://roi.ccdev.uk/
 - CCDEV Trust Studio (Self-Hosted Security Trust Portals): https://trust.ccdev.uk/
